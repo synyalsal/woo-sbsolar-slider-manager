@@ -51,7 +51,7 @@ CodeMirror editörü ile slider stillerini ve animasyonlarını düzenleyebilirs
 
 1. Repoyu klonlayın:
    ```bash
-   git clone https://github.com/kullaniciadi/sbsolar-slider-manager.git
+   git clone https://github.com/synyalsal/woo-sbsolar-slider-manager.git
    ```
 2. `sbsolar-slider-manager` klasörünü `/wp-content/plugins/` dizinine kopyalayın
 3. WordPress admin panelinde **Eklentiler** sayfasından etkinleştirin
